@@ -41,7 +41,7 @@ PROJETS = [  # (nom, ce que c'est, stack, url, mon rôle) — les 5 mis en avant
     ("Écoles au Sénégal", "Plateforme éducative en ligne", "Laravel · Angular · MySQL", "https://web-eas.taggatma.com/home", "full-stack"),
     ("Talismeas Technologies", "La plateforme de l'entreprise", "Laravel · Angular · MySQL", "https://talismeas.tech/", "full-stack"),
     ("Camassas", "Plateforme web full-stack", "Laravel · Angular · MySQL", "https://camassas.com/", "full-stack"),
-    ("Stade de Mbour", "Site officiel du club", "Angular", "https://www.stadedembour.com/", "frontend"),
+    ("Stade de Mbour", "Site officiel du club", "Laravel · Angular · MySQL", "https://www.stadedembour.com/", "full-stack"),
 ]
 AUTRES = 4  # autres projets visibles sur le portfolio (Alphaba, Nawetane, Abass Fall, Khalifa Abacar Sarr)
 
